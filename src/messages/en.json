@@ -1,0 +1,49 @@
+{
+  "NAV": {
+    "HOME": "Home",
+    "TODOS": "Tasks"
+  },
+  "COMMON": {
+    "LOADING": "Loading...",
+    "ERROR": "Something went wrong",
+    "CONFIRM": "Confirm",
+    "CANCEL": "Cancel",
+    "GO_HOME": "Go Home",
+    "TRY_AGAIN": "Try again",
+    "SEARCH": "Search...",
+    "DELETE": "Delete",
+    "SAVE": "Save"
+  },
+  "VALIDATION": {
+    "TODO_REQUIRED": "Task description is required",
+    "TODO_MAX_LENGTH": "Task description must be less than 200 characters",
+    "SEARCH_MAX_LENGTH": "Search query must be less than 100 characters"
+  },
+  "ERROR_PAGE": {
+    "TITLE": "Something went wrong!",
+    "TODOS_TITLE": "Failed to load todos"
+  },
+  "NOT_FOUND_PAGE": {
+    "TITLE": "Page Not Found",
+    "DESCRIPTION": "Could not find the requested page."
+  },
+  "TODOS": {
+    "TITLE": "My Tasks",
+    "DESCRIPTION": "Manage your tasks efficiently",
+    "INPUT_LABEL": "New Task",
+    "ADD_PLACEHOLDER": "What needs to be done?",
+    "ADD_BUTTON": "Add",
+    "MARK_COMPLETED_LABEL": "Mark as completed",
+    "MARK_COMPLETED_DESCRIPTION": "Add this task as already done",
+    "SEARCH_PLACEHOLDER": "Search tasks...",
+    "EMPTY_STATE": "No tasks yet",
+    "EMPTY_DESCRIPTION": "Add your first task to get started!",
+    "DELETE_TITLE": "Delete Task",
+    "DELETE_DESCRIPTION": "Are you sure you want to delete \"{title}\"? This action cannot be undone.",
+    "FILTER": {
+      "ALL": "All",
+      "ACTIVE": "Active",
+      "COMPLETED": "Done"
+    }
+  }
+}

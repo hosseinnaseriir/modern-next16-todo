@@ -1,0 +1,49 @@
+{
+  "NAV": {
+    "HOME": "خانه",
+    "TODOS": "وظایف"
+  },
+  "COMMON": {
+    "LOADING": "در حال بارگذاری...",
+    "ERROR": "مشکلی پیش آمد",
+    "CONFIRM": "تایید",
+    "CANCEL": "انصراف",
+    "GO_HOME": "بازگشت به خانه",
+    "TRY_AGAIN": "تلاش مجدد",
+    "SEARCH": "جستجو...",
+    "DELETE": "حذف",
+    "SAVE": "ذخیره"
+  },
+  "VALIDATION": {
+    "TODO_REQUIRED": "توضیح وظیفه الزامی است",
+    "TODO_MAX_LENGTH": "توضیح وظیفه باید کمتر از ۲۰۰ کاراکتر باشد",
+    "SEARCH_MAX_LENGTH": "عبارت جستجو باید کمتر از ۱۰۰ کاراکتر باشد"
+  },
+  "ERROR_PAGE": {
+    "TITLE": "مشکلی پیش آمد!",
+    "TODOS_TITLE": "خطا در بارگذاری وظایف"
+  },
+  "NOT_FOUND_PAGE": {
+    "TITLE": "صفحه پیدا نشد",
+    "DESCRIPTION": "صفحه مورد نظر یافت نشد."
+  },
+  "TODOS": {
+    "TITLE": "وظایف من",
+    "DESCRIPTION": "مدیریت کارآمد وظایف شما",
+    "INPUT_LABEL": "وظیفه جدید",
+    "ADD_PLACEHOLDER": "چه کاری باید انجام شود؟",
+    "ADD_BUTTON": "افزودن",
+    "MARK_COMPLETED_LABEL": "علامت‌گذاری به عنوان انجام شده",
+    "MARK_COMPLETED_DESCRIPTION": "این وظیفه را به عنوان انجام شده اضافه کنید",
+    "SEARCH_PLACEHOLDER": "جستجوی وظایف...",
+    "EMPTY_STATE": "هنوز وظیفه‌ای نیست",
+    "EMPTY_DESCRIPTION": "اولین وظیفه خود را اضافه کنید!",
+    "DELETE_TITLE": "حذف وظیفه",
+    "DELETE_DESCRIPTION": "آیا مطمئن هستید که می‌خواهید \"{title}\" را حذف کنید؟ این عمل قابل بازگشت نیست.",
+    "FILTER": {
+      "ALL": "همه",
+      "ACTIVE": "فعال",
+      "COMPLETED": "انجام شده"
+    }
+  }
+}
